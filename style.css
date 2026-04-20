@@ -1,0 +1,162 @@
+/*
+Name: Matthew Ost
+Date: April 19 2026
+Course: COP 3835
+Description: Styles section
+*/
+
+body {
+margin: 0;
+font-family: Arial, sans-serif;
+text-align: center;
+min-height: 100vh;
+}
+
+nav {
+background-color: black;
+padding: 15px;
+}
+
+nav ul {
+list-style: none;
+margin: 0;
+padding: 0;
+display: flex;
+justify-content: center;
+align-items: center;
+gap: 25px;
+flex-wrap: wrap;
+}
+
+nav ul li {
+display: inline;
+}
+
+nav ul li a {
+color: white;
+text-decoration: none;
+font-weight: bold;
+font-size: 16px;
+}
+
+nav .logo {
+color: white;
+font-weight: bold;
+font-size: 18px;
+margin-right: 30px;
+}
+
+.home {
+background-color: #007BFF;
+}
+
+.destinations {
+background-color: #f5f5dc;
+}
+
+.activities {
+background-color: #66cc99;
+}
+
+.book {
+background-color: red;
+}
+
+.about {
+background-color: #ffff99;
+}
+
+.gallery {
+background-color: #ffb347;
+}
+
+.hero img {
+width: 80%;
+max-width: 600px;
+border-radius: 10px;
+margin-top: 20px;
+}
+
+.grid {
+display: grid;
+grid-template-columns: repeat(3, 1fr);
+gap: 20px;
+padding: 20px;
+}
+
+.card img {
+width: 100%;
+height: 200px;
+object-fit: cover;
+border-radius: 10px;
+}
+
+.gallery-grid {
+display: grid;
+grid-template-columns: repeat(3, 1fr);
+gap: 15px;
+padding: 20px;
+}
+
+.gallery-grid img {
+width: 100%;
+height: 200px;
+object-fit: cover;
+border-radius: 10px;
+}
+
+.form-container {
+width: 300px;
+margin: 40px auto;
+}
+
+form {
+display: flex;
+flex-direction: column;
+align-items: center;
+gap: 10px;
+}
+
+input, select, textarea {
+width: 100%;
+padding: 8px;
+}
+
+button {
+padding: 10px;
+background: blue;
+color: white;
+border: none;
+width: 100%;
+}
+
+/* RESPONSIVE DESIGN */
+@media (max-width: 768px) {
+
+nav ul {
+flex-direction: column;
+gap: 10px;
+}
+
+.grid {
+grid-template-columns: 1fr;
+}
+
+.gallery-grid {
+grid-template-columns: 1fr;
+}
+
+.hero img {
+width: 95%;
+}
+
+.form-container {
+width: 90%;
+}
+
+table {
+width: 100%;
+font-size: 14px;
+}
+
+}
